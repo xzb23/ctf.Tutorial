@@ -337,6 +337,8 @@ $
 另外，`io.interactive()`除了用于切换到交互模式，也用于接受程序输出\
 你如果不写这行记得单独实现一下接收输出，不然python脚本会直接退出
 
+# 相关资源
+[示例程序源码](https://github.com/xzb23/ctf.Tutorial/blob/main/pwn/ret2text.c)
 
 # 授权
 [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0)
